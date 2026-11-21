@@ -1,0 +1,6 @@
+{
+  "name": "iphone-camera",
+  "description": "iPhone camera for Claude: take a photo with your iPhone's own camera screen and add it straight to the prompt.",
+  "owner": { "name": "Ekveer-Sahoo" },
+  "plugins": [{ "name": "iphone-camera", "source": "./" }]
+}

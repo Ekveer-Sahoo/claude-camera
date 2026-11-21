@@ -1,0 +1,39 @@
+{
+  "name": "iphone-camera",
+  "version": "1.0.0",
+  "description": "iPhone camera: take a photo with your iPhone's own camera screen and add it straight to the prompt.",
+  "author": { "name": "Ekveer-Sahoo" },
+  "license": "MIT",
+  "repository": "https://github.com/Ekveer-Sahoo/iphone-camera",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "mode": {
+      "type": "string",
+      "title": "How the photo is taken",
+      "description": "phone opens the iPhone's camera screen: you frame, zoom, set the flash and shoot there, then crop on the Mac; the iPhone sends the photo at 1440x1920. instant takes the shot at once with the iPhone as a webcam: no preview, 1920x1440.",
+      "default": "phone",
+      "options": [
+        "phone",
+        "instant"
+      ]
+    },
+    "button": {
+      "type": "boolean",
+      "title": "Button above the prompt",
+      "description": "Show the iPhone camera button above the prompt box. Off leaves /iphone-camera and Claude's own tool.",
+      "default": true
+    },
+    "device": {
+      "type": "string",
+      "title": "iPhone to use",
+      "description": "Part of the name or model of the iPhone to use when several are connected, such as iPhone16,2. Empty uses the one picked with the switch button, else the first found.",
+      "default": ""
+    },
+    "folder": {
+      "type": "string",
+      "title": "Where photos are saved",
+      "description": "A folder for the photos: an absolute path, one starting with ~, or one relative to the session's folder. Empty saves to ~/Pictures/claude-iphone-cam.",
+      "default": ""
+    }
+  }
+}
