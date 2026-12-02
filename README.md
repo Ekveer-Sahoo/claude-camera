@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/claude-camera-banner.png?v=7" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
+  <img src="docs/images/claude-camera-banner.png?v=8" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
 </p>
 
 # Claude Camera
@@ -29,7 +29,7 @@ Then make sure the Mac and the iPhone are signed in to the same Apple Account. T
 ## How it works
 
 <p align="center">
-  <img src="docs/images/flow.png?v=7" alt="Three ways to start: the button, the /iphone-camera command, or asking Claude. The iPhone opens its camera, you crop on the Mac, and Claude reads the file." width="100%">
+  <img src="docs/images/flow.png?v=8" alt="Three ways to start: the button, the /iphone-camera command, or asking Claude. The iPhone opens its camera, you crop on the Mac, and Claude reads the file." width="100%">
 </p>
 
 You start from the Mac in one of three ways. The iPhone opens its own camera screen, so you get the live preview, zoom, lenses and flash you already know. You shoot, or switch to the document scanner. The picture comes back to the Mac as a 1440x1920 JPEG, you crop it if you want, and it goes into the prompt as an `@` mention.
@@ -41,7 +41,7 @@ You start from the Mac in one of three ways. The iPhone opens its own camera scr
 Press `iPhone camera` above the prompt box.
 
 <p align="center">
-  <img src="docs/images/button.png?v=7" alt="The iPhone camera button above the Claude prompt box, with the name of the connected iPhone and a switch link beside it" width="100%">
+  <img src="docs/images/button.png?v=8" alt="The iPhone camera button above the Claude prompt box, with the name of the connected iPhone and a switch link beside it" width="100%">
 </p>
 
 If more than one iPhone is nearby, `switch` beside the button picks which one. Claude remembers the choice.
@@ -64,7 +64,7 @@ Say what you want in plain words: "take a photo with my iPhone and tell me what 
 The iPhone opens its own camera. Choose a photo or a document scan.
 
 <p align="center">
-  <img src="docs/images/iphone.png?v=7" alt="The iPhone camera in photo mode with zoom and flash, next to the document scanner outlining a notebook page" width="100%">
+  <img src="docs/images/iphone.png?v=8" alt="The iPhone camera in photo mode with zoom and flash, next to the document scanner outlining a notebook page" width="100%">
 </p>
 
 ## On the Mac
@@ -72,13 +72,13 @@ The iPhone opens its own camera. Choose a photo or a document scan.
 While you shoot, a window on the Mac waits for the picture.
 
 <p align="center">
-  <img src="docs/images/mac-waiting.png" alt="The Mac window waiting for the iPhone, with a Take a photo with iPhone prompt and a Cancel button" width="80%">
+  <img src="docs/images/mac-waiting.png?v=8" alt="The Mac window waiting for the iPhone, with a Take a photo with iPhone prompt and a Cancel button" width="80%">
 </p>
 
 When you tap Use Photo, the picture appears in the window.
 
 <p align="center">
-  <img src="docs/images/mac-photo.png" alt="The Mac window showing the photo from the iPhone with Retake, Scan Document, Cancel and Add to Claude buttons" width="80%">
+  <img src="docs/images/mac-photo.png?v=8" alt="The Mac window showing the photo from the iPhone with Retake, Scan Document, Cancel and Add to Claude buttons" width="80%">
 </p>
 
 ### Crop before you send
@@ -86,7 +86,7 @@ When you tap Use Photo, the picture appears in the window.
 Drag on the photo to keep only the part you care about. A small chip, one line of a datasheet, one corner of a page.
 
 <p align="center">
-  <img src="docs/images/mac-crop.png" alt="The Mac window with a white crop box drawn around one component" width="80%">
+  <img src="docs/images/mac-crop.png?v=8" alt="The Mac window with a white crop box drawn around one component" width="80%">
 </p>
 
 | Control | What it does |
