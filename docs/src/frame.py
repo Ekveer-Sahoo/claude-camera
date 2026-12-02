@@ -1,5 +1,6 @@
 """Frames the pictures the README shows: a thin white border and G2 (squircle) corners.
 Reads docs/src/raw, writes docs/images. Run after build.mjs."""
+import hashlib, re
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageChops
@@ -47,5 +48,16 @@ for name, target in shown.items():
     frame = Image.new('RGBA', (fw, fh), (255, 255, 255, 255))
     frame.putalpha(squircle_mask(fw, fh, r + b))
     frame.alpha_composite(inner, (b, b))
-    frame.save(out / f'{target}.png', optimize=True)
-    print('framed', target)
+    # The file name carries a hash of the picture, so GitHub's image cache can never serve an old one.
+    tmp = out / f'{target}.tmp.png'
+    frame.save(tmp, optimize=True)
+    tag = hashlib.sha1(tmp.read_bytes()).hexdigest()[:8]
+    for old in out.glob(f'{target}*.png'):
+        old.unlink() if old != tmp else None
+    final = out / f'{target}.{tag}.png'
+    tmp.rename(final)
+    readme = here.parent.parent / 'README.md'
+    text = readme.read_text()
+    text = re.sub(rf'docs/images/{re.escape(target)}(\.[0-9a-f]{{8}})?\.png(\?v=\d+)?', f'docs/images/{final.name}', text)
+    readme.write_text(text)
+    print('framed', final.name)
