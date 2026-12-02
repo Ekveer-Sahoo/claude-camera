@@ -13,16 +13,16 @@ It uses Apple's Continuity Camera, the same "Take Photo" and "Scan Documents" th
 One plugin, one command. At the prompt of a terminal session:
 
 ```
-/plugin install iphone-camera --marketplace Ekveer-Sahoo/iphone-camera
+/plugin install iphone-camera --marketplace Ekveer-Sahoo/claude-camera
 ```
 
 From a shell:
 
 ```
-claude plugin install iphone-camera --marketplace Ekveer-Sahoo/iphone-camera
+claude plugin install iphone-camera --marketplace Ekveer-Sahoo/claude-camera
 ```
 
-In the desktop app, where `/plugin` doesn't run: click + next to the prompt box, then Plugins, then Add marketplace with `Ekveer-Sahoo/iphone-camera`, then Add plugin.
+In the desktop app, where `/plugin` doesn't run: click + next to the prompt box, then Plugins, then Add marketplace with `Ekveer-Sahoo/claude-camera`, then Add plugin.
 
 Then make sure the Mac and the iPhone are signed in to the same Apple Account. That's the only setup. The first photo takes about fifteen seconds longer than the rest because the plugin builds a small helper app on your Mac (see [First use](#first-use)).
 

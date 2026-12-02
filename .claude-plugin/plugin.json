@@ -6,7 +6,7 @@
     "name": "Ekveer-Sahoo"
   },
   "license": "MIT",
-  "repository": "https://github.com/Ekveer-Sahoo/iphone-camera",
+  "repository": "https://github.com/Ekveer-Sahoo/claude-camera",
   "types": "./types/index.d.ts",
   "userConfig": {
     "mode": {
