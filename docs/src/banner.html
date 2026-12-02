@@ -8,14 +8,14 @@ h1{position:absolute;left:96px;top:176px;font:600 104px/1 var(--sys);letter-spac
 .mark{position:absolute;left:100px;top:96px;font:500 22px var(--sys);color:var(--mid);display:flex;gap:12px;align-items:center}
 .mark s{width:28px;height:28px;position:relative;display:block}
 .mark s::before{content:"";position:absolute;inset:0;border:2.5px solid var(--ink);border-radius:8px;clip-path:polygon(0 0,40% 0,40% 2.5px,2.5px 2.5px,2.5px 40%,0 40%,0 0,0 60%,2.5px 60%,2.5px calc(100% - 2.5px),40% calc(100% - 2.5px),40% 100%,0 100%,100% 100%,100% 60%,calc(100% - 2.5px) 60%,calc(100% - 2.5px) calc(100% - 2.5px),60% calc(100% - 2.5px),60% 100%,0 100%,0 0,60% 0,60% 2.5px,calc(100% - 2.5px) 2.5px,calc(100% - 2.5px) 40%,100% 40%,100% 0)}
-.real{position:absolute;left:880px;top:60px;height:600px;width:277px;border-radius:44px;box-shadow:0 0 0 1px rgba(28,27,25,.2),0 30px 70px rgba(28,27,25,.32)}
+.real{position:absolute;left:880px;top:60px;height:600px;width:277px;border-radius:44px;box-shadow:0 0 0 1px #404040}
 .link{position:absolute;left:1160px;top:326px;width:140px;height:2px;background:repeating-linear-gradient(90deg,var(--mid) 0 8px,transparent 8px 16px)}
-.term{left:1230px;top:330px;width:330px;height:210px;padding:22px;font-size:15px}
-.chip{display:inline-flex;gap:8px;align-items:center;background:#2C2A27;border-radius:8px;padding:8px 11px;color:#F0D9CE;font-size:14px}
+.term{left:1230px;top:330px;width:330px;height:210px;padding:22px;font-size:15px;border:1px solid #404040;box-shadow:none}
+.chip{display:inline-flex;gap:8px;align-items:center;background:#404040;border-radius:8px;padding:8px 11px;color:#fff;font-size:14px}
 .chip img{width:28px;height:21px;border-radius:3px;object-fit:cover}
-.line{margin-top:18px;color:#EDEAE2;line-height:1.5;font-size:16px}
-.line em{color:#8F8A80;font-style:normal}
-.cur{display:inline-block;width:8px;height:17px;background:#D97A55;vertical-align:-3px}
+.line{margin-top:18px;color:#fff;line-height:1.5;font-size:16px}
+.line em{color:#808080;font-style:normal}
+.cur{display:inline-block;width:8px;height:17px;background:#fff;vertical-align:-3px}
 .tag{position:absolute;left:1250px;top:292px;font:500 16px var(--sys);color:var(--mid)}
 </style>
 <div class=mark><s></s>Claude Code plugin</div>
@@ -29,6 +29,6 @@ h1{position:absolute;left:96px;top:176px;font:600 104px/1 var(--sys);letter-spac
 <img class=real src="../images/iphone-photo.png">
 <div class=link></div>
 <div class=tag>Added as a file mention</div>
-<div class=term><span class=chip><img src=photo.svg>photo-0412.jpg</span>
+<div class=term><span class=chip><img src="../images/iphone-photo.png">photo-0412.jpg</span>
 <div class=line><em>&gt;</em> which connector is this?<span class=cur></span></div>
-<div class=line style="color:#8F8A80;font-size:14px;margin-top:26px">J4 is a 4-pin UART header. 3V3, TX, RX, GND, in that order.</div></div>
+<div class=line style="color:#C2C2C2;font-size:14px;margin-top:26px">J4 is a 4-pin UART header. 3V3, TX, RX, GND, in that order.</div></div>
