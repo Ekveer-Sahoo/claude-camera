@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/claude-camera-banner.png?v=3" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
+  <img src="docs/images/claude-camera-banner.png?v=4" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
 </p>
 
 # Claude Camera
@@ -29,7 +29,7 @@ Then make sure the Mac and the iPhone are signed in to the same Apple Account. T
 ## How it works
 
 <p align="center">
-  <img src="docs/images/flow.png?v=3" alt="Three ways to start: the button, the /iphone-camera command, or asking Claude. The iPhone opens its camera, you crop on the Mac, and Claude reads the file." width="100%">
+  <img src="docs/images/flow.png?v=4" alt="Three ways to start: the button, the /iphone-camera command, or asking Claude. The iPhone opens its camera, you crop on the Mac, and Claude reads the file." width="100%">
 </p>
 
 You start from the Mac in one of three ways. The iPhone opens its own camera screen, so you get the live preview, zoom, lenses and flash you already know. You shoot, or switch to the document scanner. The picture comes back to the Mac as a 1440x1920 JPEG, you crop it if you want, and it goes into the prompt as an `@` mention.
@@ -41,7 +41,7 @@ You start from the Mac in one of three ways. The iPhone opens its own camera scr
 Press `iPhone camera` above the prompt box.
 
 <p align="center">
-  <img src="docs/images/button.png?v=3" alt="The iPhone camera button above the Claude prompt box, with the name of the connected iPhone and a switch link beside it" width="100%">
+  <img src="docs/images/button.png?v=4" alt="The iPhone camera button above the Claude prompt box, with the name of the connected iPhone and a switch link beside it" width="100%">
 </p>
 
 If more than one iPhone is nearby, `switch` beside the button picks which one. Claude remembers the choice.
@@ -64,7 +64,7 @@ Say what you want in plain words: "take a photo with my iPhone and tell me what 
 The iPhone opens its own camera. Choose a photo or a document scan.
 
 <p align="center">
-  <img src="docs/images/iphone.png?v=3" alt="The iPhone camera in photo mode with zoom and flash, next to the document scanner outlining a notebook page" width="100%">
+  <img src="docs/images/iphone.png?v=4" alt="The iPhone camera in photo mode with zoom and flash, next to the document scanner outlining a notebook page" width="100%">
 </p>
 
 ## On the Mac
@@ -139,7 +139,10 @@ The screenshots of the iPhone and the Mac window are real captures. The banner, 
 
 ```
 node docs/src/build.mjs
+python3 docs/src/frame.py
 ```
+
+The first script renders the pictures into `docs/src/raw`. The second adds the white frame and writes the finished files to `docs/images`.
 
 ## License
 
