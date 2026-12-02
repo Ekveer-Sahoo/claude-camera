@@ -1,6 +1,13 @@
 {
   "name": "iphone-camera",
-  "description": "iPhone camera for Claude: take a photo with your iPhone's own camera screen and add it straight to the prompt.",
-  "owner": { "name": "Ekveer-Sahoo" },
-  "plugins": [{ "name": "iphone-camera", "source": "./" }]
+  "description": "Claude Camera: shoot or scan with your iPhone and add the picture straight to your Claude prompt.",
+  "owner": {
+    "name": "Ekveer-Sahoo"
+  },
+  "plugins": [
+    {
+      "name": "iphone-camera",
+      "source": "./"
+    }
+  ]
 }

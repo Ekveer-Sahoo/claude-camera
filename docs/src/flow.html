@@ -1,0 +1,49 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=base.css>
+<style>
+body{width:1600px;height:800px;position:relative}
+.lab{position:absolute;top:52px;font:500 18px var(--sys);color:var(--mute);display:flex;gap:10px;align-items:center}
+.lab i{width:8px;height:8px;border-radius:50%;background:var(--mute);display:block}
+.lab.on i{background:var(--acc)}.lab.on{color:var(--ink)}
+.c{position:absolute;width:320px;background:var(--card);border:1px solid var(--hair);border-radius:16px;padding:22px 24px}
+.c h3{font:600 22px/1.2 var(--sys);letter-spacing:-.015em;margin-bottom:8px}
+.c p{font:400 17px/1.45 var(--sys);color:var(--mid)}
+.c .m{font:400 14px/1.45 var(--mono);color:var(--ink);background:#EFEBE1;border-radius:8px;padding:8px 10px;margin-top:10px;display:inline-block}
+.num{font:500 14px var(--mono);color:var(--mute);margin-bottom:10px;display:block}
+.sub{background:#F1EEE5;border-radius:12px;padding:16px 18px;margin-top:14px}
+.sub b{font:600 19px var(--sys);display:block;margin-bottom:4px}.sub span{font:400 16px/1.4 var(--sys);color:var(--mid)}
+svg{position:absolute;left:0;top:0}
+.band{position:absolute;left:40px;right:40px;top:684px;height:92px;border-radius:16px;background:var(--ink);color:#F4F1EA;display:flex;align-items:center;padding:0 36px;gap:28px}
+.band .t{font:600 24px var(--sys);letter-spacing:-.015em}.band .d{font:400 18px/1.4 var(--sys);color:#B9B4A8}
+.pill{font:500 17px var(--sys);padding:9px 18px;border-radius:20px;border:1px solid rgba(255,255,255,.25)}
+.ln{width:56px;height:2px;background:repeating-linear-gradient(90deg,#D97A55 0 6px,transparent 6px 12px)}
+.hl{border-color:rgba(184,74,35,.45);box-shadow:0 0 0 4px rgba(184,74,35,.08)}
+</style>
+<div class="lab" style="left:40px"><i></i>On your Mac</div>
+<div class="lab on" style="left:440px"><i></i>On your iPhone</div>
+<div class="lab" style="left:840px"><i></i>On your Mac</div>
+<div class="lab" style="left:1240px"><i></i>In Claude</div>
+
+<div class=c style="left:40px;top:96px;height:150px"><span class=num>Way 1</span><h3>Press the button</h3><p>Click <b style="font-weight:600;color:var(--ink)">iPhone camera</b> above the prompt box.</p></div>
+<div class=c style="left:40px;top:266px;height:150px"><span class=num>Way 2</span><h3>Run the command</h3><span class=m style="margin-top:2px">/iphone-camera what is this?</span></div>
+<div class=c style="left:40px;top:436px;height:170px"><span class=num>Way 3</span><h3>Just ask Claude</h3><p>"Take a photo with my iPhone and tell me what this part is."</p></div>
+
+<div class="c hl" style="left:440px;top:96px;height:540px"><span class=num>Step 1</span><h3>The iPhone opens its camera</h3><p>It is Apple's own Continuity Camera. Nothing to install on the phone.</p>
+<div class=sub><b>Take Photo</b><span>Frame it, zoom, set the flash, tap Use Photo.</span></div>
+<div class=sub><b>Scan Document</b><span>The document scanner flattens each page. Every page comes along.</span></div>
+<div class=sub style="background:none;padding:0;margin-top:22px"><span style="font:400 15px/1.45 var(--mono);color:var(--mute)">1440 x 1920 JPEG to the Mac</span></div></div>
+
+<div class=c style="left:840px;top:200px;height:300px"><span class=num>Step 2</span><h3>Crop on the Mac</h3><p>A window shows the photo. Drag to mark the part you want to keep.</p>
+<div style="display:flex;gap:10px;margin-top:20px;align-items:center;flex-wrap:wrap"><span class=kbd>Return</span><span style="font:400 16px var(--sys);color:var(--mid)">adds it</span><span class=kbd>Esc</span><span style="font:400 16px var(--sys);color:var(--mid)">cancels</span></div>
+<div style="margin-top:16px;font:400 16px var(--sys);color:var(--mid)">Double-click clears the crop. Retake opens the camera again.</div></div>
+
+<div class=c style="left:1240px;top:200px;height:300px"><span class=num>Step 3</span><h3>Claude reads it</h3><p>The file is saved and added to your prompt as an @ mention. Type your question and send.</p>
+<span class=m>~/Pictures/claude-iphone-cam</span></div>
+
+<svg width=1600 height=800 fill=none stroke="#B84A23" stroke-width=2 stroke-linecap=round stroke-linejoin=round>
+<path d="M360 171H400V351H432"/><path d="M360 341H400"/><path d="M360 521H400V351"/><path d="M428 345l8 6-8 6" />
+<path d="M760 351H832"/><path d="M826 345l8 6-8 6"/>
+<path d="M1160 351H1232"/><path d="M1226 345l8 6-8 6"/>
+</svg>
+
+<div class=band><span class=t>Same Apple Account on both</span><span class=pill>Mac</span><span class=ln></span><span class=pill>iPhone</span>
+<span class=d>Wi-Fi and Bluetooth on, the iPhone nearby or on a cable. That is the whole setup.</span></div>

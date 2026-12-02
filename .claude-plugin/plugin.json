@@ -1,8 +1,10 @@
 {
   "name": "iphone-camera",
   "version": "1.0.0",
-  "description": "iPhone camera: take a photo with your iPhone's own camera screen and add it straight to the prompt.",
-  "author": { "name": "Ekveer-Sahoo" },
+  "description": "Claude Camera: shoot or scan with your iPhone and add the picture straight to your Claude prompt. No iPhone app to install.",
+  "author": {
+    "name": "Ekveer-Sahoo"
+  },
   "license": "MIT",
   "repository": "https://github.com/Ekveer-Sahoo/iphone-camera",
   "types": "./types/index.d.ts",
@@ -35,5 +37,13 @@
       "description": "A folder for the photos: an absolute path, one starting with ~, or one relative to the session's folder. Empty saves to ~/Pictures/claude-iphone-cam.",
       "default": ""
     }
-  }
+  },
+  "keywords": [
+    "iphone",
+    "camera",
+    "continuity-camera",
+    "scan",
+    "photo",
+    "mac"
+  ]
 }
