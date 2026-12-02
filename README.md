@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
+  <img src="docs/images/banner.png?v=2" alt="Claude Camera: shoot or scan with your iPhone and the picture lands in your Claude prompt" width="100%">
 </p>
 
 # Claude Camera
