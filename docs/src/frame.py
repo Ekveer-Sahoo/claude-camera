@@ -11,7 +11,9 @@ shown = {'banner': 'claude-camera-banner', 'flow': 'flow', 'button': 'button',
 
 for name, target in shown.items():
     im = Image.open(raw / f'{name}.png').convert('RGBA')
-    b = max(4, im.width // 600)
+    # About 1 CSS pixel on the README page: full-width images show at ~880px, the Mac captures at 80%.
+    shown_width = 704 if name.startswith('mac-') else 880
+    b = max(2, round(im.width / shown_width))
     # Windows captured with rounded corners keep a rounded frame.
     r = 40 if im.getpixel((0, 0))[3] == 0 else 0
     frame = Image.new('RGBA', (im.width + 2 * b, im.height + 2 * b), (0, 0, 0, 0))
